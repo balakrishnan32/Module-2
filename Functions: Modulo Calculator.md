@@ -12,8 +12,18 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+# Modulo Using a Function
+def result(a, b):
+    print(a % b)
+
+a = int(input())
+b = int(input())
+
+result(a, b)
 
 ## Output
-
+17
+5
+2
 ## Result
+Thus, the Python program to define a function that computes and prints the modulo of two numbers using the % operator was written and executed successfully, and the output was verified.
